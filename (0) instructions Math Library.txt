@@ -1,0 +1,20 @@
+
+Use Keenan's library
+------------------------
+* Do nothing - it works as-is
+* Start Engine.sln - and build/run
+
+To use your library
+------------------------
+*  Cut and paste your *.cpp file into the Math/src directory
+*  Add your files to Math project
+    * Start Engine.sln
+    * select the Math project (turns bold)
+    * add the *.cpp
+    * replace the *.h
+*  Correct the Build event
+    * Start Engine.sln
+    * select the Math project (turns bold)
+    * properties -> Build Events-> Pre Link Event
+         * add a REM in front of this line to comment it out
+         * rem copy "$(ProjectDir)Keenan\*.*" "$(SolutionDir)$(Configuration)"

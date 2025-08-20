@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Azul::GameObject">
+    <Position X="1.5" Y="2.5" Width="1.5" />
+    <Members>
+      <Method Name="~GameObject" Hidden="true" />
+      <Method Name="GameObject" Hidden="true" />
+      <Method Name="operator=" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AJQAAAACAABAAhAAAARAAAAACAAIAMAAAAAhEgIAEAA=</HashCode>
+      <FileName>src\GameObject\GameObject.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="poGraphicsObject" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="GraphicsObject">
+    <Position X="4.5" Y="2.75" Width="2.5" />
+    <Members>
+      <Method Name="~GraphicsObject" Hidden="true" />
+      <Method Name="GetWorld" Hidden="true" />
+      <Method Name="GraphicsObject" Hidden="true" />
+      <Method Name="operator=" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAABBAAAAAYABAgAAAAAAAAAABAhEAAAAAA=</HashCode>
+      <FileName>src\GraphicsObject\GraphicsObject.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="pMesh" />
+      <Field Name="pShaderObj" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="GraphicsObject_ColorByVertex">
+    <Position X="4.5" Y="5.5" Width="2.5" />
+    <Members>
+      <Method Name="~GraphicsObject_ColorByVertex" Hidden="true" />
+      <Method Name="GraphicsObject_ColorByVertex" Hidden="true" />
+      <Method Name="operator=" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AIAABAAAABAAIgEAAAAAAAAAAAAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>src\GraphicsObject\GraphicsObject_ColorByVertex.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ShaderObject" Collapsed="true">
+    <Position X="8.5" Y="4.5" Width="1.5" />
+    <NestedTypes>
+      <Enum Name="ShaderObject::Name" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>src\ShaderObject\ShaderObject.h</NewMemberFileName>
+        </TypeIdentifier>
+      </Enum>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAQAAAAAQAAAgAAAAAAAAEQQAAAAAgQCEABAA=</HashCode>
+      <FileName>src\ShaderObject\ShaderObject.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ShaderObject_ColorByVertex">
+    <Position X="8" Y="5.5" Width="2.5" />
+    <Members>
+      <Method Name="~ShaderObject_ColorByVertex" Hidden="true" />
+      <Method Name="operator=" Hidden="true" />
+      <Method Name="ShaderObject_ColorByVertex" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAEAAAAAQAAAAgQAAABAABAAAAAAAQAAAAQgAgBAIAA=</HashCode>
+      <FileName>src\ShaderObject\ShaderObject_ColorByVertex.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="ConstantBuff_Projection" />
+      <Field Name="ConstantBuff_World" />
+      <Field Name="ConstantBuff_View" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="GraphicsObject_Abstract">
+    <Position X="4.5" Y="0.5" Width="2.5" />
+    <Members>
+      <Method Name="~GraphicsObject_Abstract" Hidden="true" />
+      <Method Name="GraphicsObject_Abstract" Hidden="true" />
+      <Method Name="operator=" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AJAABAAAABAAAgAAAAAAAAAAAAAAAAQAAAAgAAAAAAA=</HashCode>
+      <FileName>src\GraphicsObject\GraphicsObject_Abstract.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Mesh" Collapsed="true">
+    <Position X="8.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAgAUAAAAAgAAEAAAAAAAEQAAAAQBgQAAABAA=</HashCode>
+      <FileName>src\Mesh\Mesh.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CubeMesh" Collapsed="true">
+    <Position X="8.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgACAQAAAQAAAAAAAAEAAAAAAAAEAAAAAAgAgAAAAA=</HashCode>
+      <FileName>src\Mesh\CubeMesh.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Azul::BufferCBV">
+    <Position X="12.5" Y="5.5" Width="1.5" />
+    <Members>
+      <Method Name="~BufferCBV" Hidden="true" />
+      <Method Name="BufferCBV" Hidden="true" />
+      <Method Name="operator=" Hidden="true" />
+      <Method Name="privCreate" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAABAAAAAAAIgAAQgAAAAAAAAAAAAgAIAUAAA=</HashCode>
+      <FileName>src\Buffers\BufferCBV.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="poBufferCBV" />
+    </ShowAsAssociation>
+  </Class>
+  <Struct Name="ID3D11Buffer" Collapsed="true">
+    <Position X="15.5" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\d3d11.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
